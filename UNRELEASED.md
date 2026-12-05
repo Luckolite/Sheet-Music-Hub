@@ -1,6 +1,14 @@
 # Unreleased changes
 
-Current local desktop deployment is Hub 1.6.214 with the matching page worker. The worker uses recognition 170, Guide 311, and audio 106 (2026-11-25).
+## Hub 1.6.226 desktop deployment (2026-12-05)
+
+- The installed Hub uses recognition 178, Guide 318, and Audio 109. Its Android update offer serves Music Sheets 1.19.4 (1099).
+- Improve recognition on tilted, curved, and shadowed pages. Preserve staff ownership, accidental carry, tuplets, rests, grace notes, dynamics, and phrase markings on dense scores.
+- Preserve printed repeat signs in MusicXML and keep triplet numerals out of fingering annotations.
+- Verified the signed Library APK upgrade in the Android emulator, the Library download, and the Hub offer. The matching packaged reader passed 77 Hub self-tests and packaged page smoke checks.
+- The standalone recognition update passed CI on Windows and Linux. [Source verification](https://github.com/Luckolite/Sheet-Music-Recognition/actions/runs/47551018754)
+
+An earlier local desktop deployment was Hub 1.6.214 with the matching page worker. The worker uses recognition 170, Guide 311, and audio 106 (2026-11-25).
 
 - Preserve printed fingerings with wrapped triplets and restore downstem quartet timing.
 - Music Sheets 1.18.602 (1075) adds notation marks and growing playback to the live Sheet Reader and reduces peak memory during Android OCR.
