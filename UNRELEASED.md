@@ -1,5 +1,12 @@
 # Unreleased changes
 
+## Hub 1.6.227 desktop deployment (2026-12-09)
+
+- Reduce repeated work while reading dense scores, including meter OCR, tuplets, rests, and phrase markings.
+- Music Sheets 1.19.7 (1102) is available from Library and Sheet Hub. The desktop worker uses recognition 178, Guide 318, and Audio 109.
+- Verified the signed Android upgrade, the served APK, and the running Hub offer. The paired desktop worker passed packaged score checks and all 77 Hub self-tests.
+- [Standalone interpreter changes](https://github.com/Luckolite/Sheet-Music-Recognition/commit/9d7cc838).
+
 ## Hub 1.6.226 desktop deployment (2026-12-05)
 
 - The installed Hub uses recognition 178, Guide 318, and Audio 109. Its Android update offer serves Music Sheets 1.19.4 (1099).
