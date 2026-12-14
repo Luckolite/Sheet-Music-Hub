@@ -1,5 +1,12 @@
 # Unreleased changes
 
+## Locked sheets and singing voices (2026-12-14)
+
+- The installed Hub prepares English lyric drafts for locked sheets when computer processing is enabled. It skips excluded pages and preserves reviewed lyrics.
+- Singing playback holds vowels through short runs and filters out dynamics. It also corrects early key changes and extra notes or pauses near grace notes.
+- Music Sheets 1.19.31 (1126) is available through Library and the Hub. The installed worker uses recognition 185, Guide 318 and Audio 109.
+- [Score Reader lyric alignment](https://github.com/Luckolite/Score-Reader/commit/fa74438f06ae5d44413eb6d9bf23c5677915fb29)
+
 ## Hub 1.6.227 desktop deployment (2026-12-09)
 
 - Reduce repeated work while reading dense scores, including meter OCR, tuplets, rests, and phrase markings.
