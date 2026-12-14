@@ -1,5 +1,11 @@
 # Unreleased changes
 
+## Library sync and recovery (2026-12-14)
+
+- An older device can restore missing track or recording files without replacing a newer title, timestamp or saved track path. Deleted items stay deleted.
+- Interrupted transfers clean up partial attachments. The desktop dashboard avoids rebuilding unchanged lists, and corrected app update labels refresh while the Hub is running.
+- The installed desktop update keeps the existing page worker. All 82 Hub self-tests passed, along with 12 synthetic page checks across the supported configurations.
+
 ## Locked sheets and singing voices (2026-12-14)
 
 - The installed Hub prepares English lyric drafts for locked sheets when computer processing is enabled. It skips excluded pages and preserves reviewed lyrics.
