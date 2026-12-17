@@ -1,5 +1,11 @@
 # Unreleased changes
 
+## Score reading and compatibility (2026-12-17)
+
+- The page reader can recover broken beams across chords and recognize triplet numbers joined to slurs. It checks timing against the other staff before shortening an opening bar.
+- The Hub can read a natural followed by a flat on the same note and preserve Roman numeral markings both above and below one note.
+- Hub versions follow Score-Reader. Extra Hub releases between reader versions use a fourth number, such as 0.2.4.1.
+
 ## Library sync and recovery (2026-12-14)
 
 - An older device can restore missing track or recording files without replacing a newer title, timestamp or saved track path. Deleted items stay deleted.

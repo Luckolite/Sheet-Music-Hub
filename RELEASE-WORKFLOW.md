@@ -1,5 +1,13 @@
 # Hub update and release workflow
 
+## Version numbering
+
+Match Score-Reader’s three-part version for paired releases. If a Hub build ships before the next Score-Reader release, append a fourth number starting at 1. For example, after 0.2.4, extra Hub builds ship as 0.2.4.1 and 0.2.4.2. Return to 0.2.5 when Score-Reader ships 0.2.5.
+
+Set `ScoreReaderVersion` in the Hub project for a new reader release. Set the `HubHotfix` MSBuild property only for an intervening shipment. Reuse the same number for retries. Keep the internal Windows file version increasing independently. Check the product version in both Settings and the sync response.
+
+## Publication
+
 Continue normal updates to the shipped Hub and matching page worker, including
 required builds, compatibility checks, tests, deployment verification, and
 committing/pushing applicable repository updates. Keep the Hub and worker paired.
