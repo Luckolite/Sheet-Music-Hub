@@ -2,6 +2,8 @@
 
 ## Score reading and compatibility (2026-12-17)
 
+- The reader follows printed ties across barlines between matching notes. It checks for intervening rests and key changes to avoid joining separate attacks.
+- It also follows slurs across stems, keeps accents on the correct voice and reads natural signs in paired staves.
 - The page reader can recover broken beams across chords and recognize triplet numbers joined to slurs. It checks timing against the other staff before shortening an opening bar.
 - The Hub can read a natural followed by a flat on the same note and preserve Roman numeral markings both above and below one note.
 - Hub versions follow Score-Reader. Extra Hub releases between reader versions use a fourth number, such as 0.2.4.1.
