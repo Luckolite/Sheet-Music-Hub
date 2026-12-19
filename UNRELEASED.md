@@ -1,5 +1,7 @@
 # Unreleased changes
 
+- Playback audio 110 adds vibraphone and refreshes harp, cello, chamber strings, clarinet, bassoon and two choir voices from the selected SoundFont banks. Android and desktop use matching recordings, and both regenerate outdated playback caches.
+
 ## Score reading and compatibility (2026-12-17)
 
 - The reader follows printed ties across barlines between matching notes. It checks for intervening rests and key changes to avoid joining separate attacks.
