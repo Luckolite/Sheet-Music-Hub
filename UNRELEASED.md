@@ -1,5 +1,9 @@
 # Unreleased changes
 
+- Recognition 235 recovers solo common-time changes, compact tenor clefs, and broken octave markings, and removes false closing rests.
+- Recognition 234 reads pedal changes, interrupted lines, same-page continuations, and printed sostenuto or abbreviated signs for MusicXML export.
+- Playback audio 111 retunes Choir and Choir Ah and varies repeated entrances and release lengths for all seven recorded choirs.
+
 - Playback audio 110 adds vibraphone and refreshes harp, cello, chamber strings, clarinet, bassoon and two choir voices from the selected SoundFont banks. Android and desktop use matching recordings, and both regenerate outdated playback caches.
 
 ## Score reading and compatibility (2026-12-17)
