@@ -1,5 +1,9 @@
 # Unreleased changes
 
+- Recognition 239 improves staff assignment for shared ledger notes, opposing stems, inset and differently scaled staves, and cropped, skewed or faded staff rules. It also preserves separate systems on shaded pages and checks that covered barlines have independent geometric support.
+- The installed Hub 0.2.5.7 (2026-12-24) is paired with recognition 239, Guide 321 and Audio 114. It retains the qualified Play and Dev compatibility bundles.
+- Passed 84 Hub self-tests, nine packaged compatibility pages and three installed-worker smoke pages. Running Hub and worker hashes, capabilities and processing logs match. [Standalone reader source](https://github.com/Luckolite/Sheet-Music-Recognition/commit/c165ca5f1b3b4be46a51cda32fbf004474c6a4d9).
+
 - Recognition 235 recovers solo common-time changes, compact tenor clefs, and broken octave markings, and removes false closing rests.
 - Recognition 234 reads pedal changes, interrupted lines, same-page continuations, and printed sostenuto or abbreviated signs for MusicXML export.
 - Playback audio 111 retunes Choir and Choir Ah and varies repeated entrances and release lengths for all seven recorded choirs.
