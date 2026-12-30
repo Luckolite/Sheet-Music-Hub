@@ -1,5 +1,8 @@
 # Unreleased changes
 
+- Hub 0.3.0.4 keeps braces with the correct staff groups when a scan contains two facing pages. The page worker reuses identical image tiles and avoids repeated staff and beam searches.
+- Hub 0.3.0.3 improves how the reader follows sloping staff lines and distinguishes rests from nearby chord notes.
+
 - Hub 0.3.0.2 speeds up library sync by checking shared files once per sync and reusing the transfer plan. Music Sheets 1.19.76 sends smaller inventories and skips unnecessary work for unchanged songs.
 
 - Recognition 239 improves staff assignment for shared ledger notes, opposing stems, inset and differently scaled staves, and cropped, skewed or faded staff rules. It also preserves separate systems on shaded pages and checks that covered barlines have independent geometric support.
