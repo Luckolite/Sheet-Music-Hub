@@ -1,5 +1,7 @@
 # Unreleased changes
 
+- Hub 0.3.0.8 improves how the desktop worker reads time signatures, distinguishes rests from faint flags and keeps ensemble parts aligned when barlines are obscured. Recognition revision 248 retains guide version 327, audio version 115 and ten earlier worker profiles for Google Play and personal builds.
+
 - Hub 0.3.0.7 sends smaller library inventories when little has changed. With compatible devices, it can reuse existing media and resume interrupted transfers.
 - The 0.3.0.7 desktop worker pairs staves more accurately on scanned pages, reads closely spaced flats and rests, and rejects false measures in photo margins. Recognition revision 247 keeps guide version 327 and audio version 115. The installed Hub retains nine earlier worker profiles, including the Google Play and personal app versions.
 
