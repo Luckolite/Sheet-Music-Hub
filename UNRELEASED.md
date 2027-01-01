@@ -1,5 +1,8 @@
 # Unreleased changes
 
+- Hub 0.3.0.7 sends smaller library inventories when little has changed. With compatible devices, it can reuse existing media and resume interrupted transfers.
+- The 0.3.0.7 desktop worker pairs staves more accurately on scanned pages, reads closely spaced flats and rests, and rejects false measures in photo margins. Recognition revision 247 keeps guide version 327 and audio version 115. The installed Hub retains nine earlier worker profiles, including the Google Play and personal app versions.
+
 - Hub 0.3.0.6 improves recognition of alto and tenor clefs in printed staff headers. The desktop worker preserves the current recognition and guide contracts and compatibility with earlier app versions.
 - Hub 0.3.0.5 improves recognition of chords, shared stems, accidentals and beams on printed scores. The desktop worker retains compatibility with earlier app versions, including recognition revision 245.
 - Hub 0.3.0.4 keeps braces with the correct staff groups when a scan contains two facing pages. The page worker reuses identical image tiles and avoids repeated staff and beam searches.
