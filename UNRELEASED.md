@@ -1,5 +1,7 @@
 # Unreleased changes
 
+- Hub 0.4.0.1 uses the same reference shapes as Android and Score-Reader to recognize time signatures and printed “tr” markings consistently across platforms. Recognition revision 251 retains twelve earlier worker profiles, including revision 250.
+
 - Hub 0.4.0 improves how the desktop worker reads repeat signs, key changes and tempo markings on printed and photographed scores. It keeps bracketed parts together and distinguishes overlapping chord notes from time signatures and artificial harmonics.
 - The worker also recognizes more percussion crosses, grace notes and rests under beams. Recognition revision 250 keeps guide version 327, audio version 115 and eleven earlier worker profiles for Google Play and personal builds.
 
