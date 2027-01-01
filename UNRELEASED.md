@@ -1,5 +1,6 @@
 # Unreleased changes
 
+- Hub 0.3.0.6 improves recognition of alto and tenor clefs in printed staff headers. The desktop worker preserves the current recognition and guide contracts and compatibility with earlier app versions.
 - Hub 0.3.0.5 improves recognition of chords, shared stems, accidentals and beams on printed scores. The desktop worker retains compatibility with earlier app versions, including recognition revision 245.
 - Hub 0.3.0.4 keeps braces with the correct staff groups when a scan contains two facing pages. The page worker reuses identical image tiles and avoids repeated staff and beam searches.
 - Hub 0.3.0.3 improves how the reader follows sloping staff lines and distinguishes rests from nearby chord notes.
