@@ -1,5 +1,8 @@
 # Unreleased changes
 
+- Hub 0.4.0 improves how the desktop worker reads repeat signs, key changes and tempo markings on printed and photographed scores. It keeps bracketed parts together and distinguishes overlapping chord notes from time signatures and artificial harmonics.
+- The worker also recognizes more percussion crosses, grace notes and rests under beams. Recognition revision 250 keeps guide version 327, audio version 115 and eleven earlier worker profiles for Google Play and personal builds.
+
 - Hub 0.3.0.8 improves how the desktop worker reads time signatures, distinguishes rests from faint flags and keeps ensemble parts aligned when barlines are obscured. Recognition revision 248 retains guide version 327, audio version 115 and ten earlier worker profiles for Google Play and personal builds.
 
 - Hub 0.3.0.7 sends smaller library inventories when little has changed. With compatible devices, it can reuse existing media and resume interrupted transfers.
