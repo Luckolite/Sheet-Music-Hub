@@ -1,5 +1,7 @@
 # Unreleased changes
 
+- Hub 0.4.0.2 reads tempo numbers from printed PDFs when the beat symbol and equals sign confirm a metronome mark. Playback follows changes at the start of a system even when a heading shifts the mark to the right. Recognition revision 252 keeps thirteen earlier worker profiles, including revision 251.
+
 - Hub 0.4.0.1 uses the same reference shapes as Android and Score-Reader to recognize time signatures and printed “tr” markings consistently across platforms. Recognition revision 251 retains twelve earlier worker profiles, including revision 250.
 
 - Hub 0.4.0 improves how the desktop worker reads repeat signs, key changes and tempo markings on printed and photographed scores. It keeps bracketed parts together and distinguishes overlapping chord notes from time signatures and artificial harmonics.
